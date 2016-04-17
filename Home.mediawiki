@@ -1,8 +1,9 @@
-h3.IVAN World Map Research
+=IVAN World Map Research=
 
-h4.Introduction
+==Introduction==
 
 A wiki for explaining key themes to be investigated for improving IVAN's world map generation
+
 
 
 
